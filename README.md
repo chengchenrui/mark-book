@@ -1,3 +1,5 @@
+
+
 # mark-book
 
 ## SDK 配置
@@ -7,7 +9,7 @@
 注意要选这IDEA中的jre
 ![jre.png](images/img-jre.png)
 ```
-<!-- 导入的devkit模式的idea插件项目 model必须为 PLUGIN_MODULE -->
+<!-- 导入的devkit模式的idea插件项目 module必须为 PLUGIN_MODULE -->
 <?xml version="1.0" encoding="UTF-8"?>
 <module type="PLUGIN_MODULE" version="4">
   <component name="DevKit.ModuleBuildProperties" url="file://$MODULE_DIR$/resources/META-INF/plugin.xml" />
